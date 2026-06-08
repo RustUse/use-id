@@ -22,7 +22,7 @@ version = "0.0.1"
 
 [workspace.dependencies]
 ulid = "1.2.1"
-uuid = { version = "1.18.1", default-features = false, features = ["std"] }
+uuid = { version = "1.23.2", default-features = false, features = ["std"] }
 
 [workspace.metadata.rustuse.release]
 publish = false
